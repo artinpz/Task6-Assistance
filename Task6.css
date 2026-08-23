@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krona+One&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--color-2);
+}
+
+:root{
+    --color-1 :         #DC0155;
+    --color-2 :         #F4F3F8;
+    --main-color-text : #333333;
+    --color-text-2 :    #909090;
+    --font-text :       "Poppins", sans-serif;
+    --font-text-2 :     "Bebas Neue", sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+}
+
+.navbar .menu{
+    display: flex;
+    align-items: center;
+}
+
+.navbar .menu ul{
+    list-style: none;
+    display: flex;
+    gap: 56px;
+}
+
+.navbar .menu ul li a{
+    text-decoration: none;
+    font-family: var(--font-text);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--main-color-text);
+}
+
+.mid-box{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.left-box{
+    width: 784px;
+    height: 448px;
+    display: flex;
+    flex-direction: column;
+    gap: 64.5px;
+    position: relative;
+    left: 70px;
+}
+
+.left-box .left-box-text{
+    width: 784px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.left-box .left-box-text p{
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 40px;
+    color: var(--main-color-text);
+}
+
+#span-1{
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--main-color-text);
+    line-height: 100%;
+    position: relative;
+    top: 8px;
+}
+
+.left-box .left-box-text span{
+    font-family: var(--font-text-2);
+    font-size: 120px;
+    font-weight: 400;
+    line-height: 120px;
+    color: var(--color-1);
+}
+
+.left-box .left-box-text h1{
+    font-family: var(--font-text-2);
+    font-size: 120px;
+    font-weight: 400;
+    line-height: 120px;
+    color: var(--main-color-text);
+}
+
+.left-box .left-box-button button{
+    width: 180px;
+    height: 60px;
+    background-color: var(--color-1);
+    border-radius: 32px;
+    border: none;
+    padding: 16.5px 34px;
+
+    font-family: var(--font-text);
+    font-size: 18px;
+    font-weight: 400;
+    color: #F4F3F8;
+}
+
+.right-box{
+    width: 859px;
+    height: 639px;
+    margin-top: 50px;
+}
+
+.right-box .woman-image{
+    display: flex;
+}
+
+#woman{
+    position: relative;
+    right: 400px;
+}
+
+#bgc{
+    position: relative;
+    left: 180px;
+}
+
+.right-box .dot-image{
+    display: flex;
+    justify-content: space-between;
+}
+
+.right-box .dot-image .image-1{
+    position: relative;
+    top: -320px;
+    left: 80px;
+}
+
+.right-box .dot-image .image-2{
+    position: relative;
+    top: -600px;
+    right: 80px;
+}
+
+.list-box{
+    width: 200px;
+    height: 112px;
+    background-color: var(--color-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border-radius: 24px;
+    box-shadow: 0px 24px 15px #00000026;
+
+    position: relative;
+    top: -700px;
+    left: 100px;
+}
+
+.list-box .list-image{
+    width: 64px;
+    height: 64px;
+    border-radius: 24px;
+    background-color: var(--color-1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text p{
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--main-color-text);
+}
+
+.text span{
+    font-family: var(--font-text);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-text-2);
+}
+
+.product-box{
+    width: 336px;
+    height: 112px;
+    background-color: var(--color-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border-radius: 24px;
+    box-shadow: 0px 24px 15px #00000026;
+
+    position: relative;
+    top: -370px;
+    left: 500px;
+}
+
+.product-box .product-image{
+    width: 64px;
+    height: 64px;
+    border-radius: 24px;
+    background-color: var(--color-1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.star-box{
+    width: 202px;
+    height: 109px;
+    background-color: var(--color-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border-radius: 24px;
+    box-shadow: 0px 24px 15px #00000026;
+
+    position: relative;
+    top: -880px;
+    left: 700px;
+}
+
+.star-box .star-image{
+    width: 31px;
+    height: 31px;
+}
+
+.service-box{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+
+    position: relative;
+    left: 110px;
+}
+
+.service-box .service-text h2{
+    font-family: var(--font-text-2);
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--main-color-text);
+}
+
+.service-box .service-options{
+    display: flex;
+    gap: 32px;
+}
+
+.service-box .service-options .option-box{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.service-box .service-options .option-box .option-text{
+    width: 300px;
+    height: 98px;
+}
+
+.service-box .service-options .option-box .option-text p{
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--main-color-text);
+}
+
+.service-box .service-options .option-box .option-text span{
+    font-family: var(--font-text);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-text-2);
+}
+
+.blur-pink-box-1{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    background-color: var(--color-1);
+    opacity: 10%;
+    filter: blur(50px);
+    
+    position: absolute;
+}
+
+.blur-pink-box-2{
+    width: 600px;
+    height: 600px;
+    border-radius: 100%;
+    background-color: #E50F0F80;
+
+}
